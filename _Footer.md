@@ -1,0 +1,1 @@
+Generate Controller GC created by [Gaëtan Cottrez](http://www.laviedunwebdeveloper.com)
