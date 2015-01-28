@@ -117,6 +117,9 @@ The form is divided into 5 parts :
 ![Image of list of fields](http://generatecontrollergc.laviedunwebdeveloper.com/assets/images/list_of_fields.jpg)
 
 ![Image of list of fields](http://generatecontrollergc.laviedunwebdeveloper.com/assets/images/list_of_fields_2.jpg)
+
+You can generate as many lines as you want using the button add a line.
+
 ###Database	
 * **Name of the field** : This is the name of the field that will be created in the table in the database for the controller. This field is required for the creation of a line.
 * **Type of the field** : This is the type of field that you create in the database. This field is required for the creation of a line.
@@ -149,8 +152,12 @@ The form is divided into 5 parts :
 * **Primary key** : If you want to change the default key (the one your table) by another just for the use of the list. (see [Grocery CRUD](http://www.grocerycrud.com/documentation/options_functions/set_primary_key))
 
 ***
+
+Finally, click on the button register to start the generation that will be very fast.
+After the success message you can test your new controller by typing in the URL of your application the name you have given to your controller.
+
+***
 Dont forget to watch Generate Controller GC.  
 You can also contribute and help me :).
 
 Remember maximize your time by automating your actions !
-
